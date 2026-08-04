@@ -1,0 +1,6 @@
+J.1. LoRA Setup
+Models were finetuned with LoRA (rank 32, alpha 32, dropout 0.1) applied to projection layers (down proj, gate proj,
+up proj, k proj, q proj, v proj, o proj).
+J.2. Hyperparameters
+Training for 2 epochs gave the best results. Settings: per device batch size 32, learning rate 2e-4, gradient checkpointing,
+warmup 100 steps, logging 10 steps, and saving every 500 steps.

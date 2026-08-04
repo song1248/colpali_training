@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Training outputs and datasets
+output/
+data/
+
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Agent and session state
+.agents/
+.claude/
+.codex/
+.gstack/
+.omc/
+
+# Local experiment and editor files
+*.log
+.idea/
+.vscode/
+
+# Nested checkout metadata is not part of the parent repository
+colpali/.git/
